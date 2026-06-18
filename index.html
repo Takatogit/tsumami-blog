@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>たのしいお酒おつまみブログ | コンビニおつまみ＆簡単アレンジレシピ</title>
+  <meta name="description" content="コンビニ食材で爆速５分！ビールやワイン、ハイボールに合う簡単でヘルシーなおつまみレシピを紹介。お酒をさらにたのしくするアレンジアイデア満載です。">
+  
+  <!-- CSS files -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-container">
+      <div class="logo" id="logo">
+        <a href="index.html">
+          <span class="logo-icon">🥂</span>
+          <div class="logo-text-group">
+            <span>たのしいお酒レシピ</span>
+            <span class="logo-sub">CONVENIENCE SNACK BLOG</span>
+          </div>
+        </a>
+      </div>
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">レシピ一覧</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero-section">
+    <div class="container">
+      <span class="hero-subtitle">お家飲みをもっとたのしく、もっと美味しく</span>
+      <h1 class="hero-title">コンビニ食材でつくる<br>簡単極上おつまみレシピ</h1>
+      <p class="hero-description">
+        「爆速５分」で作れるお手軽メニューから、お酒とのペアリングが抜群なヘルシーアレンジまで。今日から試せる美味しいアイデアをお届けします。
+      </p>
+    </div>
+  </section>
+
+  <!-- Recipe List Section -->
+  <main class="recipe-section" id="recipes">
+    <div class="container">
+      <h2 class="section-title">おつまみレシピ</h2>
+      
+      <!-- Filter Section -->
+      <div class="filter-container-custom" id="filter-container-custom">
+        <div class="filter-row">
+          <span class="filter-label">🏷️ 特徴・気分：</span>
+          <div class="filter-wrapper" id="filter-features-wrapper">
+            <!-- JS dynamically injects feature filter buttons here -->
+          </div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">🍶 合うお酒：</span>
+          <div class="filter-wrapper" id="filter-drinks-wrapper">
+            <!-- JS dynamically injects drink filter buttons here -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Recipes Grid -->
+      <div class="recipe-grid" id="recipe-grid">
+        <!-- JS dynamically injects recipe cards here -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-container">
+      <div class="footer-logo">
+        たのしいお酒<span>レシピ</span>
+      </div>
+      <nav class="footer-nav">
+        <ul>
+          <li><a href="index.html">ホーム</a></li>
+          <li><a href="#recipes">レシピ一覧</a></li>
+        </ul>
+      </nav>
+      <div class="copyright">
+        &copy; 2026 たのしいお酒おつまみブログ. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
